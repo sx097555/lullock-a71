@@ -13,11 +13,11 @@ export function createInput(canvas, world, onBegin, getScreen, onRestart) {
   let lastAngle = 0;
 
   function centre() {
-    return { x: canvas.width / 2, y: canvas.height / 2 - 8 };
+    return { x: canvas.width / 2, y: canvas.height / 2 + 6 };
   }
 
   function ringRadius() {
-    return Math.min(canvas.width, canvas.height) * 0.32;
+    return Math.min(canvas.width, canvas.height) * 0.30;
   }
 
   function pickPiece(x, y) {
