@@ -169,8 +169,8 @@ export function draw(ctx, world, screen, width, height) {
   const pal = CONFIG.palette;
   const dim = state.dim;
   const cx = width / 2;
-  const cy = height / 2 - 8;
-  const ringR = Math.min(width, height) * 0.32;
+  const cy = height / 2 + 6;
+  const ringR = Math.min(width, height) * 0.30;
 
   // Night sky, deepening as pieces settle.
   const sky = ctx.createLinearGradient(0, 0, 0, height);
@@ -298,10 +298,10 @@ export function draw(ctx, world, screen, width, height) {
   ctx.fillStyle = rgba(pal.text, 0.92);
   if (screen === 'title') {
     ctx.font = `300 ${Math.round(height * 0.085)}px Georgia, serif`;
-    ctx.fillText(CONFIG.title, cx, height * 0.16);
+    ctx.fillText(CONFIG.title, cx, height * 0.11);
     ctx.font = `300 ${Math.round(height * 0.038)}px Georgia, serif`;
     ctx.fillStyle = rgba(pal.text, 0.75);
-    ctx.fillText('a slow rotating puzzle for the end of the day', cx, height * 0.16 + 34);
+    ctx.fillText('a slow rotating puzzle for the end of the day', cx, height * 0.11 + 30);
     ctx.font = `${Math.round(height * 0.032)}px Georgia, serif`;
     ctx.fillStyle = rgba(pal.text, 0.85);
     ctx.fillText('drag a piece around the ring until it finds its home · arrow keys turn it, too', cx, height * 0.86);
