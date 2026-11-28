@@ -330,7 +330,7 @@ export function draw(ctx, world, screen, width, height) {
     ctx.fill();
     ctx.font = `300 ${Math.round(height * 0.075)}px Georgia, serif`;
     ctx.fillStyle = rgba(pal.text, 0.95);
-    ctx.fillText(phase.kind === 'in' ? 'breathe in…' : 'breathe out…', cx, cy - radius - 26);
+    ctx.fillText(phase.kind === 'in' ? 'breathe in…' : 'breathe out…', cx, height * 0.14);
     ctx.font = `${Math.round(height * 0.032)}px Georgia, serif`;
     ctx.fillStyle = rgba(pal.text, 0.75);
     ctx.fillText(`breath ${phase.breath + 1} of ${CONFIG.breaths}`, cx, height * 0.9);
